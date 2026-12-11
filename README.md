@@ -17,6 +17,12 @@ Workshop skills for running projects, checking work, documenting a brand, and ke
 
 Download the [repository ZIP](https://github.com/Xpmhb/Make-Work-Smarter/archive/refs/heads/main.zip) and extract it, or clone this repository. Copy a complete folder from `skills/` into `~/.agents/skills/` for personal use or `.agents/skills/` in a project. Start a new session and invoke the folder name with a dollar sign, for example `$brand-design-guide`. Keep each folder's supporting references and license with it.
 
+## Superpowers
+
+[Superpowers by Jesse Vincent and contributors](https://github.com/obra/superpowers) is a companion collection for software projects, including brainstorming, implementation planning, test-driven development, and debugging. Use the [upstream installation guide](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md#installation) to set it up in your coding agent.
+
+**Workshop ZIP users:** [Download the matching Superpowers ZIP](https://github.com/obra/superpowers/archive/22f0b463e7a5e579904dd6211a520321035526f7.zip) separately. **Git users:** from the workshop repository root, run `git submodule update --init -- collections/superpowers` to fetch the pinned collection.
+
 ## Additional audit workflows
 
 - **Requirements versus delivery plan.** In a [GitHub Spec Kit](https://github.com/github/spec-kit) project, generate the specification, plan, and tasks, then invoke the installed Analyze command. The [pinned command template](workflows/spec-kit/analyze.md) is included for reference and depends on Spec Kit's generated project files, scripts, and command substitutions.
