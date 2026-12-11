@@ -8,6 +8,7 @@ Workshop skills for running projects, checking work, documenting a brand, and ke
 |---|---|
 | [Grill Me](skills/grill-me/) | “Challenge my launch plan before I commit to it.” |
 | [Project Thread Operator](skills/project-thread-operator/) | “Start this project. Track decisions, blockers, and the next action.” |
+| [Technical Work Auditor](skills/technical-work-auditor/) | Audit this BigQuery result. Show an independent check and explain what remains uncertain. |
 | [Validate Data](skills/validate-data/) | “Check the joins, denominator, and reporting period behind this chart.” |
 | [Claim Evidence Review](skills/claim-evidence-review/) | “Compare this executive summary with the source records. Which discrepancies could change the decision?” |
 | [Brand Design Guide](skills/brand-design-guide/) | “Start my brand intake. Use our current guide and approved assets, then interview me until we can approve DESIGN.md.” |
